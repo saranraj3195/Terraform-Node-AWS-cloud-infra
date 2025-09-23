@@ -1,1 +1,1 @@
-# Node + Terraform + GitHub Actions Sample
+# Node + Terraform 
